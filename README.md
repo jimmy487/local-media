@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Claude natively can't make pictures or speak. Your graphics card can.</b><br>
-  Ask in plain words. Claude writes the prompt, runs the model on your GPU, checks the result and hands you the file.
+  Put that GPU to work. A cloud model does the thinking, local models do the making, and you just ask.
 </p>
 
 <p align="center">
@@ -12,6 +12,19 @@
 | Before | "Turn this into winter" |
 |:---:|:---:|
 | ![A cabin by a lake in autumn light](samples/cabin.png) | ![The same cabin under snow](samples/cabin-winter.png) |
+
+## Cloud brains, local muscle
+
+You already own a powerful graphics card. This skill lets Claude use it.
+
+| ☁️ Claude, in the cloud | 🖥️ Open models, on your GPU |
+|---|---|
+| understands what you want | paint the picture |
+| writes the detailed prompt | speak the line |
+| picks the right model for the job | edit, upscale and clone voices |
+| looks at the picture and asks for fixes | transcribe the speech so Claude can check it |
+
+Each does what it's best at. You get one conversation that can write your game, draw its icons and voice its shopkeeper.
 
 ## Why use it
 
@@ -38,7 +51,7 @@ It makes stills and audio, not moving video. Picture backgrounds are opaque.
 
 ## Samples
 
-<p align="center"><img src="samples/set.png" width="720" alt="Red, blue and green potion icons in one matching style"></p>
+<p align="center"><img src="samples/set.png" width="480" alt="Red, blue and green potion icons in one matching style"></p>
 <p align="center"><img src="samples/poster.png" width="380" alt="Vintage travel poster reading Stillwater Lake, Cabins open all winter"></p>
 
 **Listen:** [a voice designed from a description](samples/design.wav) · [that voice cloned onto a new line](samples/cosy.wav) · [a preset voice](samples/say.wav)
