@@ -5,7 +5,7 @@
 |---|---|---|---|
 | photo, painting, scene | `image.py generate` | Z-Image Turbo | about 15 s |
 | readable text, logo, poster, icon, flat art | `image.py generate --model text` | FLUX.3 Image Klein | about 16 s |
-| change a picture, combine references | `image.py edit -r a.png [-r b.png]` | FLUX.3 Image Klein | about 15 s |
+| change a picture, combine references | `image.py edit -r a.png [-r b.png]` | FLUX.3 Image Klein | about 35 s |
 | 4x bigger | `image.py upscale` (`--art` for flat art) | Real-ESRGAN | about 6 s |
 
 `--count 4` also writes a numbered contact sheet. Keep `--seed` to repeat a result.

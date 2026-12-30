@@ -60,7 +60,8 @@ def diffusion(a, prompt, refs):
 
 def sheet(images, out):
     """Numbered left to right, top to bottom, starting at 1."""
-    cols = 2 if len(images) <= 4 else 3 if len(images) <= 9 else 4
+    n = len(images)
+    cols = n if n <= 3 else 2 if n == 4 else 3 if n <= 9 else 4
     inputs, graph = [], ""
     for i, img in enumerate(images):
         inputs += ["-i", img]
