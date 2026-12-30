@@ -1,5 +1,5 @@
 """Shared helpers: paths, catalogue, GPU detection, verified downloads, running the engines."""
-import contextlib, hashlib, json, os, platform, shlex, shutil, subprocess, sys, tarfile, tempfile, urllib.request, zipfile
+import contextlib, hashlib, http.client, json, os, platform, shlex, shutil, subprocess, sys, tarfile, tempfile, urllib.request, zipfile
 from pathlib import Path
 
 SKILL = Path(__file__).resolve().parent.parent
@@ -85,10 +85,15 @@ def fetch(item, dest):
     have = part.stat().st_size if part.exists() else 0
     if have < item["size"]:
         req = urllib.request.Request(item["url"], headers={"Range": f"bytes={have}-"} if have else {})
-        with urllib.request.urlopen(req, timeout=60) as r:
-            resumed = have and r.status == 206
-            with open(part, "ab" if resumed else "wb") as out:
-                shutil.copyfileobj(r, out, 1 << 22)
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                resumed = have and r.status == 206
+                with open(part, "ab" if resumed else "wb") as out:
+                    shutil.copyfileobj(r, out, 1 << 22)
+        except (OSError, http.client.HTTPException) as e:
+            die(f"{dest.name}: download failed ({e}). Run the same command again to continue.")
+        if part.stat().st_size < item["size"]:  # dropped connection: keep the partial file
+            die(f"{dest.name}: the connection dropped. Run the same command again to continue.")
     if sha256(part) != item["sha256"]:
         part.unlink()
         die(f"{dest.name}: hash mismatch, partial file deleted. Run setup again.")

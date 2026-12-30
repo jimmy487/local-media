@@ -5,7 +5,7 @@
   setup.py --models kokoro,voxcpm2 --yes
   setup.py --sets image --link-from DIR     reuse model files you already have (matched by size and hash)
 """
-import argparse, os, shutil
+import argparse, os, shutil, sys
 from pathlib import Path
 from common import CATALOGUE, HOME, die, fetch, gpu, install_engine, sha256, tier
 
@@ -92,4 +92,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except KeyboardInterrupt:
+        sys.exit("\nStopped. Run the same command again to continue where it left off.")
