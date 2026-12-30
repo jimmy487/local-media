@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+tools/bench.tsv
+/samples/*
+!/samples/cabin.png
+!/samples/cabin-winter.png
+!/samples/poster.png
+!/samples/set.png
+!/samples/design.wav
+!/samples/cosy.wav
+!/samples/say.wav
+PLAN.md
+!/samples/banner.png

@@ -1,0 +1,5 @@
+{
+  "name": "local-media",
+  "owner": {"name": "jimmy487"},
+  "plugins": [{"name": "local-media", "source": "./", "description": "Local image and voice generation for Claude on your own GPU"}]
+}

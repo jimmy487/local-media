@@ -1,0 +1,310 @@
+{
+ "checked": "2026-12-29",
+ "engines": {
+  "sd": {
+   "tag": "master-1352-400a530",
+   "linux": {
+    "name": "sd-master-400a530-bin-Linux-Ubuntu-24.04-x86_64-vulkan.zip",
+    "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1352-400a530/sd-master-400a530-bin-Linux-Ubuntu-24.04-x86_64-vulkan.zip",
+    "size": 40653433,
+    "sha256": "62a5d3f3913ec80cda499c2d2bd52e6d2e49eff6aa021dfbb2a5aa2bb8193d61"
+   },
+   "windows": {
+    "name": "sd-master-400a530-bin-win-vulkan-x64.zip",
+    "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1352-400a530/sd-master-400a530-bin-win-vulkan-x64.zip",
+    "size": 23999917,
+    "sha256": "8deed846e8ca3d3aff009f64bbde37b23719b9484e8fd091382640bfecce694a"
+   }
+  },
+  "audio": {
+   "tag": "v0.9.9",
+   "linux": {
+    "name": "audio-v0.9.9-bin-ubuntu-x64-vulkan-portable.tar.gz",
+    "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.9/audio-v0.9.9-bin-ubuntu-x64-vulkan-portable.tar.gz",
+    "size": 95517504,
+    "sha256": "6c01ed5f6a6a6add1d15978ed91f4e229f0f10bbaa7f4a7eb1dd98f7ad8a4564"
+   },
+   "windows": {
+    "name": "audio-v0.9.9-bin-windows-x64-vulkan-portable.zip",
+    "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.9/audio-v0.9.9-bin-windows-x64-vulkan-portable.zip",
+    "size": 59411087,
+    "sha256": "99e8a05111441e504b9c3df7a4f8c4a3d79abc3fd2c4ea14e50d09e11718295f"
+   }
+  }
+ },
+ "models": {
+  "zimage-q8": {
+   "kind": "image",
+   "licence": "Apache-2.0",
+   "commercial": "commercial use allowed",
+   "files": [
+    {
+     "name": "z_image_turbo-Q8_0.gguf",
+     "url": "https://huggingface.co/leejet/Z-Image-Turbo-GGUF/resolve/main/z_image_turbo-Q8_0.gguf",
+     "size": 6577440704,
+     "sha256": "df1c5baa86d1398c979495a6072dbcee79444fdb884a2445582ba0769c44e9a1"
+    }
+   ]
+  },
+  "zimage-q4": {
+   "kind": "image",
+   "licence": "Apache-2.0",
+   "commercial": "commercial use allowed",
+   "files": [
+    {
+     "name": "z_image_turbo-Q4_K.gguf",
+     "url": "https://huggingface.co/leejet/Z-Image-Turbo-GGUF/resolve/main/z_image_turbo-Q4_K.gguf",
+     "size": 3864250304,
+     "sha256": "14b375ab4f226bc5378f68f37e899ef3c2242b8541e61e2bc1aff40976086fbd"
+    }
+   ]
+  },
+  "zimage-vae": {
+   "kind": "image",
+   "licence": "Apache-2.0",
+   "commercial": "commercial use allowed",
+   "files": [
+    {
+     "name": "ae.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors",
+     "size": 335304388,
+     "sha256": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38"
+    }
+   ]
+  },
+  "qwen3-4b-q8": {
+   "kind": "image",
+   "licence": "Apache-2.0",
+   "commercial": "commercial use allowed",
+   "files": [
+    {
+     "name": "Qwen3-4B-Instruct-2507-Q8_0.gguf",
+     "url": "https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/main/Qwen3-4B-Instruct-2507-Q8_0.gguf",
+     "size": 4280405600,
+     "sha256": "391c1e410fd9f4cf2de2b510273b56a84c19ce18f4fa3bfb3774031dac4ef068"
+    }
+   ]
+  },
+  "qwen3-4b-q4": {
+   "kind": "image",
+   "licence": "Apache-2.0",
+   "commercial": "commercial use allowed",
+   "files": [
+    {
+     "name": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+     "url": "https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/main/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+     "size": 2497281120,
+     "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597"
+    }
+   ]
+  },
+  "flux3-q8": {
+   "kind": "image",
+   "licence": "FLUX Kommunity License",
+   "commercial": "commercial use of outputs only if yearly revenue is under US$5M",
+   "files": [
+    {
+     "name": "flux3-image-klein-Q8_0.gguf",
+     "url": "https://huggingface.co/leejet/flux-3-image-klein-GGUF/resolve/main/flux3-image-klein-Q8_0.gguf",
+     "size": 6151716032,
+     "sha256": "8b71ffd749bcacbd50cc0acca4f2d31a044c94412743e1e780db99bf13f89752"
+    }
+   ]
+  },
+  "flux3-q4": {
+   "kind": "image",
+   "licence": "FLUX Kommunity License",
+   "commercial": "commercial use of outputs only if yearly revenue is under US$5M",
+   "files": [
+    {
+     "name": "flux3-image-klein-Q4_K.gguf",
+     "url": "https://huggingface.co/leejet/flux-3-image-klein-GGUF/resolve/main/flux3-image-klein-Q4_K.gguf",
+     "size": 3514023104,
+     "sha256": "19ddbfbed61da4bb16ebf169aaf48e9e5db43aba557be1ee537e9f00f586092e"
+    }
+   ]
+  },
+  "flux2-vae": {
+   "kind": "image",
+   "licence": "Apache-2.0",
+   "commercial": "commercial use allowed",
+   "files": [
+    {
+     "name": "flux2-vae.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/flux2-klein-4B/resolve/main/split_files/vae/flux2-vae.safetensors",
+     "size": 336211292,
+     "sha256": "868fe7b343cc8f3a19dbcfcafbc3d5f888802be3f89bd81b65b3621a066ce8f3"
+    }
+   ]
+  },
+  "qwen3vl-q8": {
+   "kind": "image",
+   "licence": "Apache-2.0",
+   "commercial": "commercial use allowed",
+   "files": [
+    {
+     "name": "Qwen3VL-4B-Instruct-Q8_0.gguf",
+     "url": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct-GGUF/resolve/main/Qwen3VL-4B-Instruct-Q8_0.gguf",
+     "size": 4280406144,
+     "sha256": "054721f478bc5fa6beffb7f38eae575d45298f88cbb8d2f83ef675a727863eb1"
+    }
+   ]
+  },
+  "qwen3vl-q4": {
+   "kind": "image",
+   "licence": "Apache-2.0",
+   "commercial": "commercial use allowed",
+   "files": [
+    {
+     "name": "Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+     "url": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct-GGUF/resolve/main/Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+     "size": 2497281664,
+     "sha256": "66358cb18bb6b3b1b6675aa412c7a88ef01d228f481184d13668e5201c730a0a"
+    }
+   ]
+  },
+  "qwen3vl-mmproj": {
+   "kind": "image",
+   "licence": "Apache-2.0",
+   "commercial": "commercial use allowed",
+   "files": [
+    {
+     "name": "mmproj-Qwen3VL-4B-Instruct-F16.gguf",
+     "url": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct-GGUF/resolve/main/mmproj-Qwen3VL-4B-Instruct-F16.gguf",
+     "size": 836180256,
+     "sha256": "256f3a43bd4205ffef48d6b92715e1e70b5b0e9aef06522584967513a9985331"
+    }
+   ]
+  },
+  "kokoro": {
+   "kind": "voice",
+   "licence": "Apache-2.0",
+   "commercial": "commercial use allowed",
+   "files": [
+    {
+     "name": "kokoro-82m-q8_0.gguf",
+     "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/main/Kokoro-82M-GGUF/kokoro-82m-q8_0.gguf",
+     "size": 189550976,
+     "sha256": "9a4ca6176460cdc8c7845b804c0bbe85a4791ee3ffff568a3fdadbb708c63f47"
+    }
+   ]
+  },
+  "cosyvoice3": {
+   "kind": "voice",
+   "licence": "Apache-2.0",
+   "commercial": "commercial use allowed",
+   "files": [
+    {
+     "name": "cosyvoice3-q8_0.gguf",
+     "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/main/CosyVoice3-GGUF/cosyvoice3-q8_0.gguf",
+     "size": 2257658336,
+     "sha256": "d13bd731ead92d6d514d5749d9b59ea1b3ae735569fa46978250caaf5c983133"
+    }
+   ]
+  },
+  "chatterbox": {
+   "kind": "voice",
+   "licence": "MIT",
+   "commercial": "commercial use allowed",
+   "files": [
+    {
+     "name": "chatterbox-f16.gguf",
+     "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/main/Chatterbox-GGUF/chatterbox-f16.gguf",
+     "size": 3744365922,
+     "sha256": "615371181a0bffe8239cf6f724d57f2b153618c52c31d526c8f20eacc763c6e1"
+    }
+   ]
+  },
+  "qwen-design": {
+   "kind": "voice",
+   "licence": "Apache-2.0",
+   "commercial": "commercial use allowed",
+   "files": [
+    {
+     "name": "qwen3-tts-12hz-1.7b-voicedesign-q8_0.gguf",
+     "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/main/Qwen3-TTS-12Hz-1.7B-VoiceDesign-GGUF/qwen3-tts-12hz-1.7b-voicedesign-q8_0.gguf",
+     "size": 2817000064,
+     "sha256": "b86e03d1d2077bbaed157ab7a7fc646c3e309e69afa52c5e1c86b622b4715057"
+    }
+   ]
+  },
+  "qwen-clone": {
+   "kind": "voice",
+   "licence": "Apache-2.0",
+   "commercial": "commercial use allowed",
+   "files": [
+    {
+     "name": "qwen3-tts-12hz-1.7b-base-q8_0_v2.gguf",
+     "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/main/Qwen3-TTS-12Hz-1.7B-Base-GGUF/qwen3-tts-12hz-1.7b-base-q8_0_v2.gguf",
+     "size": 2695186240,
+     "sha256": "92641a8022d521efd79a5db45e952589b3f2b781680f9abfcf26f075d37b86c6"
+    }
+   ]
+  },
+  "voxcpm2": {
+   "kind": "voice",
+   "licence": "Apache-2.0",
+   "commercial": "commercial use allowed",
+   "files": [
+    {
+     "name": "voxcpm2-q8_0.gguf",
+     "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/main/VoxCPM2-GGUF/voxcpm2-q8_0.gguf",
+     "size": 2955007488,
+     "sha256": "8df1faf274e1bdeedef1fd9ddd6aba6632536f66f2e080991d2352af35ceef72"
+    }
+   ]
+  },
+  "asr": {
+   "kind": "check",
+   "licence": "Apache-2.0",
+   "commercial": "commercial use allowed",
+   "files": [
+    {
+     "name": "qwen3-asr-0.6b-q8_0.gguf",
+     "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/main/Qwen3-ASR-0.6B-GGUF/qwen3-asr-0.6b-q8_0.gguf",
+     "size": 1151279968,
+     "sha256": "5c53bbb9a6b2ade85c16c290c560658ca18b78a23c323378528f1f945683fcbe"
+    }
+   ]
+  },
+  "aligner": {
+   "kind": "check",
+   "licence": "Apache-2.0",
+   "commercial": "commercial use allowed",
+   "files": [
+    {
+     "name": "qwen3-forced-aligner-0.6b-q8_0.gguf",
+     "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/main/Qwen3-ForcedAligner-0.6B-GGUF/qwen3-forced-aligner-0.6b-q8_0.gguf",
+     "size": 1142622368,
+     "sha256": "d37d7be5f34ee71a495fe7f391267f1cab88e91b7b7b257df07061eecdea936e"
+    }
+   ]
+  },
+  "esrgan-photo": {
+   "kind": "image",
+   "licence": "BSD-3-Clause",
+   "commercial": "commercial use allowed",
+   "files": [
+    {
+     "name": "RealESRGAN_x4plus.pth",
+     "url": "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth",
+     "size": 67040989,
+     "sha256": "4fa0d38905f75ac06eb49a7951b426670021be3018265fd191d2125df9d682f1"
+    }
+   ]
+  },
+  "esrgan-art": {
+   "kind": "image",
+   "licence": "BSD-3-Clause",
+   "commercial": "commercial use allowed",
+   "files": [
+    {
+     "name": "RealESRGAN_x4plus_anime_6B.pth",
+     "url": "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.2.4/RealESRGAN_x4plus_anime_6B.pth",
+     "size": 17938799,
+     "sha256": "f872d837d3c90ed2e05227bed711af5671a6fd1c9f7d7e91c911a61f155e99da"
+    }
+   ]
+  }
+ }
+}
